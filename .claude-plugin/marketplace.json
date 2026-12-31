@@ -1,0 +1,30 @@
+{
+  "name": "benchme",
+  "owner": {
+    "name": "jlatorree",
+    "url": "https://github.com/jlatorree"
+  },
+  "description": "benchme para varios agentes (Claude Code, Codex y Antigravity): benchmarks de producto, servicio y experiencia en 3 modos acumulables.",
+  "plugins": [
+    {
+      "name": "benchme",
+      "source": "./",
+      "description": "Diseña y ejecuta benchmarks de producto, servicio y experiencia en 3 modos acumulables: relevamiento y documentación trazable de webs o apps, benchmark táctico con diagnóstico de causa raíz, o estudio estratégico completo con triangulación, insights no obvios, posicionamiento estructural y hoja de ruta.",
+      "author": {
+        "name": "jlatorree",
+        "url": "https://github.com/jlatorree"
+      },
+      "homepage": "https://github.com/jlatorree/benchme",
+      "repository": "https://github.com/jlatorree/benchme",
+      "keywords": [
+        "benchmark",
+        "competitive-analysis",
+        "ux-research",
+        "service-design",
+        "product-strategy"
+      ],
+      "category": "productivity",
+      "version": "1.0.0"
+    }
+  ]
+}
