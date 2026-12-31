@@ -7,11 +7,12 @@ Haz en un solo mensaje las que el usuario aún no respondió:
 - **Decisión:** ¿qué dispara este benchmark y qué decisión debe habilitar? (igualar un estándar, diferenciarse, diseñar un flujo nuevo, priorizar)
 - **Audiencia y horizonte:** ¿quién lo leerá y para qué periodo se decide?
 - **Lentes:** ¿basta la mirada del usuario final o importa también un intermediario (socio, distribuidor, vendedor)?
-- **Qué ya existe:** ¿tienes webs que quieras revisar, entrevistas, visitas, estudios anteriores, capturas o hipótesis del equipo?
+- **Qué ya existe:** ¿tienes webs que quieras revisar, entrevistas, visitas, estudios anteriores o capturas?
+- **Hipótesis:** ¿qué crees que vamos a encontrar? Dos o tres, antes de ver nada mío.
 - **Profundidad:** ¿documentar primero (Modo 1), diagnóstico rápido (Modo 2) o estudio completo (Modo 3)?
 - **Límites:** ¿qué datos son confidenciales y qué queda fuera?
 
-Las hipótesis que cuente se guardan textuales en el plan, para contrastarlas después.
+Las hipótesis se guardan textuales en el plan, para contrastarlas después. Si no tiene, anótalo y sigue.
 
 ## Mapa cerrado
 
@@ -23,12 +24,14 @@ Pocos referentes, mirados a fondo. Elige los roles que la decisión necesita:
 | **Par estructural** | Comparte modelo de negocio, regulación o perfil de usuario |
 | **Referente global** | Muestra hasta dónde llega el modelo |
 | **Especialista** | Sobresale en una etapa concreta |
+| **Statu quo o sustituto** | Lo que haría el cliente si la oferta no existiera: nada, resolverlo por su cuenta o usar algo de otra categoría |
 | **Industria análoga** | Resuelve mejor una fricción que también existe aquí (Modo 3, o si el problema lo pide) |
 | **Literatura** | Estudios que prueban o desmienten una solución: 5 a 10 (Modo 3, o decisiones de alto riesgo) |
 
 **Tope total, sin contar literatura:** Modo 1, hasta 6 o la lista que trae el usuario; Modo 2, 3 a 5; Modo 3, 6 a 8. Si el usuario quiere más, dile cuánta profundidad se pierde y decidan juntos.
 
 - Si el benchmark es para un servicio que ya existe, ese servicio también se documenta desde afuera, con las mismas etapas y datos comunes. No cuenta en el tope.
+- Todo mapa incluye al menos un statu quo o sustituto, también cuando el usuario trae su lista. No cuenta en el tope.
 - Cada referente dice en qué etapa o dimensión aporta. Su ficha cubre esas etapas; la del servicio propio y la del competidor local, todas. Si dos aportan lo mismo, queda uno.
 - Anota de 1 a 3 descartados con su motivo: responde por adelantado al "¿y por qué no miraron a X?".
 - Una lista que trae el usuario es el mapa; propón ajustes solo ante un vacío claro.
@@ -65,6 +68,7 @@ De 3 a 5 datos que se buscan igual en cada referente, en todos los modos, para p
 | Referente | Rol | Etapas donde aporta |
 | :--- | :--- | :--- |
 | [Servicio propio, si existe] | Punto de partida | Todas |
+| [No hacer nada o sustituto] | Statu quo o sustituto | ... |
 
 **Descartados:** [referente: motivo]
 

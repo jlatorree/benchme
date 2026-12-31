@@ -15,7 +15,7 @@ Usa lo mejor que tenga tu entorno, en este orden: navegador interactivo, lectura
 
 ## Ficha
 
-Una por referente del plan, incluido el servicio propio. La literatura va en una sola ficha, con otra forma: por cada estudio, qué prueba, con qué muestra y qué límite tiene.
+Una por referente del plan, incluido el servicio propio. En la de un statu quo o sustituto, en vez de qué ofrece, va por qué el cliente se queda ahí y qué le cuesta. Lo que no tenga fuente queda como vacío en el Modo 1 y como hipótesis en los Modos 2 y 3. La literatura va en una sola ficha, con otra forma: por cada estudio, qué prueba, con qué muestra y qué límite tiene.
 
 ```markdown
 # Ficha: [referente]
@@ -40,7 +40,7 @@ Una por referente del plan, incluido el servicio propio. La literatura va en una
 - ...
 ```
 
-- Los datos comunes van en el orden del plan. Si un referente lo mide de otra forma, anota la diferencia tal cual; si a una industria análoga no le aplica, escribe `No aplica`.
+- Los datos comunes van en el orden del plan. Si un referente lo mide de otra forma, anota la diferencia tal cual; si a un referente no le aplica (una industria análoga, el statu quo), escribe `No aplica`.
 - Precios, plazos y condiciones van con su texto exacto: una captura no se puede buscar ni citar.
 
 ## Capturas de pantalla

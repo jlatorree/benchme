@@ -2,13 +2,13 @@
 
 ## Informes
 
-Las secciones son un punto de partida: quita, une o reordena según la decisión y la audiencia. En cualquier forma quedan la evidencia con sus códigos, la causa raíz, los descartes, lo que falta confirmar y la lista de fuentes citadas.
+Las secciones son un punto de partida: quita, une o reordena según la decisión y la audiencia. En cualquier forma quedan la evidencia con sus códigos, la causa raíz, lo que falta confirmar y la lista de fuentes citadas.
 
 **Informe táctico (Modo 2)**
 1. Contexto y alcance
 2. Diagnóstico propio y del competidor, con causa raíz
 3. Insights: por qué importan las brechas
-4. Brechas y decisiones, con sus descartes
+4. Qué igualar, en qué diferenciarse, qué vigilar y qué ignorar, con lo que tendría que ser cierto para cada apuesta
 5. Acciones (Ahora y Siguiente), responsables y qué falta confirmar
 
 **Informe madre (Modo 3)**
@@ -16,8 +16,9 @@ Las secciones son un punto de partida: quita, une o reordena según la decisión
 2. Método: fuentes, criterios del mapa y glosario
 3. Diagnóstico comparativo, con los marcos elegidos
 4. Insights y evidencia encadenada a decisiones
-5. Valor para el negocio, journey ideal y hoja de ruta
-6. Descartes, señales de futuro si aplica, qué queda claro y qué falta confirmar (roles, inversión, medición)
+5. Qué igualar, en qué diferenciarse, qué vigilar y qué ignorar, con lo que tendría que ser cierto para cada apuesta
+6. Valor para el negocio, journey ideal y hoja de ruta
+7. La opción descartada y por qué, señales de futuro si aplica, qué queda claro y qué falta confirmar (roles, inversión, medición)
 
 El texto es para quien lo recibe y debe poder enviarse tal cual. Las notas de trabajo y tus supuestos van en tu mensaje al usuario.
 
@@ -49,4 +50,5 @@ Corre el validador y comprueba:
 - [ ] Cada juicio tuyo lleva `propuesta de la IA` o consta en el estado como confirmado.
 - [ ] Cada cifra o juicio lleva su límite, si lo tiene.
 - [ ] Ningún dato del anexo interno ni nombre de entrevistado en el entregable.
-- [ ] Están los descartes y lo que falta confirmar.
+- [ ] Cada punto de la tabla de posturas tiene la suya y cada apuesta, qué tendría que ser cierto.
+- [ ] Está lo que falta confirmar.

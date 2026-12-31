@@ -48,7 +48,7 @@ Se acumulan: el Modo 1 es la base de los otros dos.
 
 Lee `references/01-encuadre-y-plan.md`, que sirve para esta fase y la siguiente. Conversa antes de abrir ninguna web. De los insumos internos (entrevistas, visitas, documentos, benchmarks anteriores) anota cuáles hay y dónde están, y déjalos cerrados hasta la Capa 2: así la mirada externa se hace **a ciegas**.
 
-**Terminado cuando:** resumiste la decisión que habilita el estudio, quién lo leerá y para cuándo, qué insumos hay y qué es confidencial, y el usuario lo confirmó. **DETENTE AQUÍ.**
+**Terminado cuando:** resumiste la decisión que habilita el estudio, quién lo leerá y para cuándo, qué insumos hay, qué hipótesis trae y qué es confidencial, y el usuario lo confirmó. **DETENTE AQUÍ.**
 
 ### Fase 1 · Plan
 
@@ -68,15 +68,15 @@ Propón el plan con su plantilla: modo, journey o dimensiones, mapa cerrado con 
 
 Lee `references/04-sintesis-y-estrategia.md`. Arma el diagnóstico con causa raíz y destila de 4 a 6 insights en la síntesis.
 
-**Terminado cuando:** cada causa nombra un mecanismo, cada insight se apoya en al menos dos evidencias independientes y dice qué está probado y qué es interpretación (si ninguna trae la voz del usuario, es una hipótesis por validar), la síntesis está guardada y el usuario los discutió contigo. **DETENTE AQUÍ** al presentarlos.
+**Terminado cuando:** cada causa nombra un mecanismo, cada insight se apoya en al menos dos evidencias independientes y dice qué está probado y qué es interpretación (si ninguna trae la voz del usuario, es una hipótesis por validar), la síntesis está guardada, el usuario discutió contigo los insights y sabe cuáles de sus hipótesis se sostienen, caen o quedan abiertas. **DETENTE AQUÍ** al presentarlos.
 
 ### Fase 4 · Decisiones y entregable (Modos 2 y 3)
 
-1. Con los insights aprobados como filtro, elige qué prácticas de los referentes resuelven el problema y aplica los marcos del menú de `references/04-sintesis-y-estrategia.md` que ayuden a decidir. Guárdalos en la síntesis.
-2. Muestra juntos tus juicios (puntajes, posiciones, prioridades, porqués), cada uno con su evidencia, y la estructura que propones para el informe. El usuario corrige o confirma. **DETENTE AQUÍ.**
+1. Con los insights aprobados como filtro, arma la **tabla de posturas**, aplica los marcos que ayuden a decidir y somete el resultado al desafío, como indica `references/04-sintesis-y-estrategia.md`. Guárdalo en la síntesis.
+2. Muestra juntos tus juicios (posturas, puntajes, posiciones, prioridades, porqués), cada uno con su evidencia, lo que dejó el desafío y la estructura que propones para el informe. El usuario corrige o confirma. **DETENTE AQUÍ.**
 3. Redacta con `references/05-entregables.md`.
 
-**Terminado cuando:** el informe está guardado, pasó la revisión de esa referencia y el validador sin errores, y el usuario sabe qué falta confirmar.
+**Terminado cuando:** cada punto de la tabla tiene su postura, cada apuesta dice qué tendría que ser cierto, el informe está guardado, pasó la revisión de esa referencia y el validador sin errores, y el usuario sabe qué falta confirmar.
 
 ## Reglas
 

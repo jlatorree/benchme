@@ -1,6 +1,6 @@
 {
   "name": "benchme",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Diseña y ejecuta benchmarks de producto, servicio y experiencia en 3 modos acumulables: relevamiento y documentación trazable de webs o apps, benchmark táctico con diagnóstico de causa raíz, o estudio estratégico completo con triangulación, insights no obvios, posicionamiento estructural y hoja de ruta.",
   "author": {
     "name": "Jonathan Latorre",

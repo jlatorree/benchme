@@ -5,12 +5,14 @@ Un skill para agentes de IA que diseña y ejecuta **benchmarks de producto, serv
 ## Cómo funciona
 
 - **Escucha antes de buscar:** en la Fase 0 entiende el problema, quién decide, qué avances ya traes (entrevistas, visitas, capturas, links) y qué datos son confidenciales. No busca nada todavía.
-- **Mapa cerrado:** en la Fase 1 te propone un plan con pocos referentes elegidos por rol (competidor local, pares, especialistas, industrias análogas, estudios) y deja por escrito a quién se descartó y por qué. Recién con tu OK empieza a investigar.
+- **Mapa cerrado:** en la Fase 1 te propone un plan con pocos referentes elegidos por rol (competidor local, pares, especialistas, lo que el cliente haría sin ti, industrias análogas, estudios) y deja por escrito a quién se descartó y por qué. Recién con tu OK empieza a investigar.
 - **Tres modos acumulables:** puedes arrancar solo documentando webs (**Modo 1**), hacer un diagnóstico táctico (**Modo 2**) o ir al estudio estratégico completo (**Modo 3**). Desde el Modo 1 se acuerdan 3 a 5 datos que se buscan igual en todos los referentes, así lo que documentas ya se puede comparar si después decides subir de nivel.
 - **En dos capas (afuera vs. adentro):** primero revisa solo lo que ve un usuario desde afuera (*Outside-In*), sin abrir todavía tus insumos internos, para no contaminar el análisis; luego cruza eso con tus entrevistas, visitas o datos internos en una bitácora de triangulación.
 - **Evidencia trazable y sin inventos:** cada dato vive en un solo lugar y se cita por su código (`[F-XX]` fuentes externas, `[P-XX]` insumos internos, `[E-XX]` entrevistas anonimizadas, `INC-XX` fallos web). Lo que no existe en público se marca como `No disponible en fuentes públicas`, y lo confidencial queda aparte.
 - **Capturas de pantalla:** guarda la imagen de lo que sustenta cada hallazgo, con el código de su fuente y la fecha. Te queda el respaldo si la página cambia y material para informes y presentaciones.
 - **Se sabe quién opina:** los puntajes, prioridades y porqués que deduce el agente van como `propuesta de la IA` hasta que tú los corrijas o confirmes. Lo confirmado va sin etiqueta.
+- **Decide, no copia:** cada práctica comparada termina en igualar, diferenciar, vigilar o ignorar, para no acabar haciendo lo mismo que todos. Antes del informe se desafía la recomendación: ¿alguien la discutiría y qué tendría que ser cierto para que funcione?
+- **Tus hipótesis a prueba:** las pide antes de investigar y te dice cuáles se sostienen y cuáles caen.
 - **Insights de verdad, no obviedades:** antes de proponer soluciones, arma el diagnóstico con causa raíz y te presenta 4 a 6 insights humanos para conversarlos y retarlos contigo.
 - **Frenos explícitos (*Stop Gates*):** el agente se detiene al cerrar cada fase clave para que tú apruebes antes de seguir, y no se adelante a sintetizar cuando solo pediste documentar.
 - **Tú no programas:** el agente corre el validador y te explica en simple qué guardó, qué asumió, qué no pudo comprobar y qué sigue.
@@ -25,8 +27,8 @@ Un skill para agentes de IA que diseña y ejecuta **benchmarks de producto, serv
 | "Solo quiero revisar y documentar estas webs" | Propone un plan en **Modo 1**, arma las fichas de la mirada externa, registra `[F-XX]` con sus capturas, anota errores (`INC-XX`) y vacíos, compara los datos comunes lado a lado y se detiene sin sacar conclusiones todavía. |
 | "Propónme el plan de investigación" | Define el modo, el journey en voz del usuario, el mapa cerrado de referentes (con descartes) y los datos a comparar, y espera tu OK. |
 | "Ahora suma estas entrevistas / visita de campo" | Anonimiza entrevistados (`[E-XX]`), segrega métricas confidenciales y arma la bitácora de triangulación comparando el afuera contra el adentro. Te cuenta qué hipótesis cayeron antes de seguir. |
-| "Saca los insights" | Cruza fuentes, literatura y campo para proponerte 4 a 6 insights no obvios (distinguiendo hechos de hipótesis) y conversarlos contigo. |
-| "Haz el benchmark táctico / completo" | Baja los insights aprobados a causa raíz, posicionamiento estructural, evidencia encadenada a decisiones, valor para el negocio, hoja de ruta (`Ahora / Siguiente / Después`) y descartes. |
+| "Saca los insights" | Cruza fuentes, literatura y campo para proponerte 4 a 6 insights no obvios (distinguiendo hechos de hipótesis), decirte qué pasó con tus hipótesis y conversarlos contigo. |
+| "Haz el benchmark táctico / completo" | Baja los insights aprobados a causa raíz, posicionamiento estructural, posturas, evidencia encadenada a decisiones, valor para el negocio, hoja de ruta (`Ahora / Siguiente / Después`) y el desafío a la recomendación. |
 | "Pásalo a storyframe para presentar" | Arma el guion narrativo acto por acto antes de pasar a láminas, cuidando que no se contradiga con el informe madre. |
 | "Retoma el benchmark" | Lee `estado_benchmark.md` (o `tablero.md` si usas `brainme`) y sigue desde la fase aprobada, incluso si vienes de otro agente. |
 
@@ -97,7 +99,7 @@ estado_benchmark.md   modo, fase, tus decisiones, dudas abiertas y lo que sigue
 | `references/01-encuadre-y-plan.md` | Preguntas de la Fase 0, roles y tope del mapa cerrado, journey, datos comunes, y plantillas del plan y del estado. |
 | `references/02-mirada-externa.md` | Cómo mirar cada web, ficha, inconsistencias `INC-XX`, capturas de pantalla, registro de fuentes, comparación y cierre del Modo 1. |
 | `references/03-triangulacion.md` | Cómo sumar entrevistas y datos internos sin exponer lo confidencial. Se lee solo si los hay. |
-| `references/04-sintesis-y-estrategia.md` | La síntesis: diagnóstico con causa raíz, insights y menú de marcos estratégicos. |
+| `references/04-sintesis-y-estrategia.md` | La síntesis: hipótesis, diagnóstico con causa raíz, insights, posturas, marcos y desafío. |
 | `references/05-entregables.md` | Informes de los Modos 2 y 3 (adaptables), storyframe, redacción y revisión final. |
 | `scripts/validar_benchme.py` | Validador en Python 3 sin dependencias: detecta citas `[F-XX]` / `[P-XX]` huérfanas (también en rangos), códigos repetidos, inconsistencias `INC-XX` sin registrar, entrevistas `[E-XX]` fuera de la muestra, códigos mal escritos, capturas que faltan, falta de archivo de estado y marcadores pendientes (`TODO:`, `TBD`, `[completar]`, `[pendiente]`). Avisa de forma aproximada si hay porcentajes, montos o proporciones sin fuente. |
 | `scripts/instalar.py` | Enlaza el skill desde una única carpeta canónica hacia Codex, Claude Code y Antigravity (incluye `--estado` y `--quitar`). |
