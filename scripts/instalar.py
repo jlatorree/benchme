@@ -12,7 +12,8 @@ import os
 import sys
 
 SKILL_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKILL_NAME = os.path.basename(SKILL_DIR)
+# Nombre fijo: la carpeta puede llamarse distinto (el ZIP de GitHub se descomprime como benchme-main).
+SKILL_NAME = "benchme"
 
 # Rutas globales estándar de descubrimiento por motor:
 # - OpenAI Codex (y estándar abierto Agent Skills): ~/.agents/skills/<name>
@@ -45,14 +46,22 @@ def procesar(quitar: bool):
             continue
 
         if os.path.islink(ruta):
-            if quitar:
-                os.remove(ruta)
-                print(f"{motor}: enlace quitado ({ruta}).")
-                continue
             if os.path.realpath(ruta) == real_origen:
-                print(f"{motor}: ya estaba enlazado ({ruta}).")
+                if quitar:
+                    os.remove(ruta)
+                    print(f"{motor}: enlace quitado ({ruta}).")
+                else:
+                    print(f"{motor}: ya estaba enlazado ({ruta}).")
                 continue
-            os.remove(ruta)
+            if os.path.exists(ruta):
+                print(f"{motor}: {ruta} apunta a otra carpeta ({os.path.realpath(ruta)}); no lo toqué.")
+                if not quitar:
+                    print("  Para usar esta copia, corre antes `instalar.py --quitar` desde la otra carpeta.")
+                continue
+            if quitar:
+                print(f"{motor}: {ruta} es un enlace roto a otra carpeta; no lo toqué.")
+                continue
+            os.remove(ruta)  # enlace roto: su carpeta ya no existe, se reemplaza
         elif os.path.exists(ruta):
             print(f"{motor}: ya existe una carpeta distinta en {ruta}; no la toqué.")
             continue
@@ -66,7 +75,7 @@ def procesar(quitar: bool):
         print(f"{motor}: instalado en {ruta} -> {SKILL_DIR}")
 
     if not quitar:
-        print("\nListo. Abre una sesión nueva en cada motor para cargar `benchme`.")
+        print("\nTerminado. Abre una sesión nueva en cada motor para cargar `benchme`.")
 
 
 def main():
